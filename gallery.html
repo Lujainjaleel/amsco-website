@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery - Alliance Management Services</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    .gallery-page-header { text-align:center; padding: 120px 20px 40px; background: #f8fafc; }
+    .gallery-page-header h1 { color:#1e3a8a; }
+    .gallery .gallery-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .back-link { display:inline-flex; align-items:center; gap:.5rem; margin-top: 1rem; color:#1e3a8a; text-decoration:none; font-weight:600; }
+    /* Ensure images don't overlap and keep aspect ratio */
+    .gallery .gallery-item { border-radius: 12px; overflow: hidden; background: #fff; }
+    .gallery .gallery-item img { width: 100%; height: auto; display: block; }
+  </style>
+  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => { if (window.AOS) AOS.init(); });
+  </script>
+  </head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <i class="fas fa-anchor"></i>
+        <h2>Alliance Management Services</h2>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html#home" class="nav-link">Home</a></li>
+        <li><a href="index.html#about" class="nav-link">About</a></li>
+        <li><a href="index.html#services" class="nav-link">Services</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <header class="gallery-page-header">
+    <h1>Gallery</h1>
+    <p class="section-subtitle">Capturing our maritime operations around the Maldives</p>
+    <a class="back-link" href="index.html#services"><i class="fas fa-arrow-left"></i> Back to Services</a>
+  </header>
+
+  <section class="gallery">
+    <div class="container">
+      <div class="gallery-grid">
+        <!-- New images from August 11th -->
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-11 at 07.44.10.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-11 at 07.43.44.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-11 at 07.43.33.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-11 at 07.43.13.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-11 at 07.40.53.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-11 at 07.40.11.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-11 at 07.39.43.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-11 at 07.38.58.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-11 at 07.38.13.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-11 at 07.37.33.jpeg" alt="Gallery image" /></div>
+        <!-- Original images from August 10th -->
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.10.07 (3).jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.10.07 (2).jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.10.07 (1).jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.06.27.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.06.26 (2).jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.06.26 (1).jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.06.25.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.55.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.13.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.12 (2).jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.12 (1).jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.12.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.11 (1).jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.11.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.10 (2).jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.10 (1).jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.10.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.09 (1).jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.09.jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.08 (2).jpeg" alt="Gallery image" /></div>
+        <div class="gallery-item"><img src="Gallery/WhatsApp Image 2025-08-10 at 06.03.08 (1).jpeg" alt="Gallery image" /></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2024 Alliance Management Services Company. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+
