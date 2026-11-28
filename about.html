@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Alliance Management Services Company</title>
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚓</text></svg>">
+    <meta name="description" content="Learn about Alliance Management Services Company, your trusted maritime partner in the Maldives since 2000.">
+    <meta name="keywords" content="about us, maritime services, Maldives, shipping, yacht services, cruise support">
+    <meta name="theme-color" content="#0a1f3c">
+    <link rel="canonical" href="https://www.amsco.com.mv/about.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Alliance Management Services Company">
+    <meta property="og:title" content="About Us - Alliance Management Services Company">
+    <meta property="og:description" content="Learn about Alliance Management Services Company, your trusted maritime partner in the Maldives since 2000.">
+    <meta property="og:url" content="https://www.amsco.com.mv/about.html">
+    <meta property="og:image" content="https://www.amsco.com.mv/Gallery/about_hero.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About Us - Alliance Management Services Company">
+    <meta name="twitter:description" content="Learn about Alliance Management Services Company, your trusted maritime partner in the Maldives since 2000.">
+    <meta name="twitter:image" content="https://www.amsco.com.mv/Gallery/about_hero.jpeg">
+
+    <!--
+        Decides, before anything is drawn, whether to play animations.
+        - No animations if the visitor's device asks for reduced motion.
+        - Safety net: if the animation code never starts, everything is shown anyway.
+    -->
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add('js');
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            d.classList.add('motion');
+            try {
+                if (sessionStorage.getItem('amsco-intro')) d.classList.add('intro-skip');
+            } catch (e) {}
+            window.__amscoFailsafe = setTimeout(function () {
+                d.classList.remove('motion');
+            }, 5000);
+        })();
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- First photo the visitor sees -->
+    <link rel="preload" as="image" type="image/webp"
+          imagesrcset="Gallery/web/about-hero-900.webp 900w, Gallery/web/about-hero-1600.webp 1600w, Gallery/web/about-hero-2400.webp 2400w"
+          imagesizes="(orientation: portrait) 130vh, 100vw">
+
+    <link rel="stylesheet" href="amsco.css?v=9">
+
+    <!-- Animation libraries -->
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+    <script defer src="amsco.js?v=6"></script>
+</head>
+<body>
+    <!-- Icons used on this page -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+        <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 12h16M14 6l6 6-6 6"/>
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m5 12.5 4.5 4.5L19 7.5"/>
+        </symbol>
+        <symbol id="i-anchor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="5" r="3"/><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/>
+        </symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>
+        </symbol>
+        <symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.500 1.500L13 8 4.800 6.200c-.5-.1-.9.1-1.100.5l-.3.5c-.2.5-.1 1 .3 1.300L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.500 5.300c.3.4.8.5 1.300.3l.5-.2c.4-.3.6-.7.5-1.200z"/>
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>
+        </symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>
+        </symbol>
+        <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.030-.967-.273-.099-.471-.148-.670.150-.197.297-.767.966-.940 1.164-.173.199-.347.223-.644.075-.297-.150-1.255-.463-2.390-1.475-.883-.788-1.480-1.761-1.653-2.059-.173-.297-.018-.458.130-.606.134-.133.298-.347.446-.520.149-.174.198-.298.298-.497.099-.198.050-.371-.025-.520-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.500-.669-.510-.173-.008-.371-.010-.570-.010-.198 0-.520.074-.792.372-.272.297-1.040 1.016-1.040 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.200 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.360.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.570-.347m-5.421 7.403h-.004a9.870 9.870 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.860 9.860 0 0 1-1.510-5.260c.001-5.450 4.436-9.884 9.888-9.884 2.640 0 5.122 1.030 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.450-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.050 0C5.495 0 .160 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 0 0-3.480-8.413z"/>
+        </symbol>
+    </svg>
+
+    <!-- Navigation -->
+    <header class="nav">
+        <a class="nav__logo" href="index.html" aria-label="AMSCO home">
+            <img src="logo/thumbnail_Outlook-Descriptio.png" alt="AMSCO Logo" width="100" height="42">
+        </a>
+        <nav class="nav__links" aria-label="Main">
+            <a href="index.html">Home</a>
+            <a href="about.html" aria-current="page">About</a>
+            <a href="services.html">Services</a>
+            <a href="explore.html">Explore</a>
+            <a href="team.html">Our Team</a>
+        </nav>
+        <a class="nav__cta" href="enquire.html">Contact</a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+            <span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Full-screen menu (phones and tablets) -->
+    <div class="menu" id="menu">
+        <nav class="menu__links" aria-label="Mobile">
+            <a href="index.html"><span>Home</span></a>
+            <a href="about.html" aria-current="page"><span>About</span></a>
+            <a href="services.html"><span>Services</span></a>
+            <a href="explore.html"><span>Explore</span></a>
+            <a href="team.html"><span>Our Team</span></a>
+            <a href="enquire.html"><span>Contact</span></a>
+        </nav>
+        <div class="menu__foot">
+            <a href="tel:+9607786444">+960 7786444</a>
+            <a href="mailto:abdullah.jaleel@amsco.com.mv">abdullah.jaleel@amsco.com.mv</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero hero--page">
+            <div class="hero__media">
+                <img class="hero__img" src="Gallery/web/about-hero-1600.webp" srcset="Gallery/web/about-hero-900.webp 900w, Gallery/web/about-hero-1600.webp 1600w, Gallery/web/about-hero-2400.webp 2400w" sizes="(orientation: portrait) 130vh, 100vw" width="2400" height="1200" alt="Luxury Yacht" fetchpriority="high">
+            </div>
+            <div class="hero__shade"></div>
+            <div class="hero__content">
+                <h1 class="hero__eyebrow" data-intro>About Us</h1>
+                <p class="hero__title" data-split data-intro>Your Voyage.<br>Our <em>Precision.</em></p>
+            </div>
+        </section>
+        <!-- Discover the AMSCO Way -->
+        <section class="section">
+            <div class="statement" data-reveal-group>
+                <h2 class="display" data-split>Discover the AMSCO WAY</h2>
+                <span class="rule"></span>
+                <p class="lead">Since 2000, we've elevated maritime operations across the Maldives, setting the benchmark for excellence at sea. Having managed more vessels than any other agency, AMSCO is trusted by the world's largest cargo operators, leading cruise lines, and the most luxurious superyachts — a reputation earned through precision, reliability, and seamless service.</p>
+            </div>
+        </section>
+        <!-- Our story -->
+        <section class="section section--white">
+            <div class="split">
+                <div class="split__media split__media--tall parallax" data-wipe>
+                    <img src="Gallery/web/screenshot-2025-10-10-at-22-57-20-1180.webp" srcset="Gallery/web/screenshot-2025-10-10-at-22-57-20-700.webp 700w, Gallery/web/screenshot-2025-10-10-at-22-57-20-1180.webp 1180w" sizes="(min-width: 900px) 50vw, 100vw" width="1180" height="1582" alt="AMSCO Maritime Operations" loading="lazy" decoding="async">
+                </div>
+                <div class="split__body" data-reveal-group>
+                    <p class="lead">Founded in 2000 by Abdullah Jaleel and Hussain Abdullah, AMSCO began with a vision to bring world-class standards to the Maldivian maritime industry. Guided by decades of experience, they created more than a company — they built a philosophy: that every operation should feel effortless.</p>
+                    <p class="lead">That philosophy became the AMSCO Way — a legacy of seamless service, precision, and trust that continues to define who we are today. From cargo vessels to luxury superyachts, every voyage we manage carries the same spirit of excellence that inspired our founders.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Port locations and map -->
+        <section class="section section--navy">
+            <div class="ports">
+                <div class="ports__intro" data-reveal-group>
+                    <h2 class="display" data-split>Our Port Locations</h2>
+                    <button class="port" type="button" data-port="male" data-lng="73.5091" data-lat="4.1753">
+                    <svg aria-hidden="true"><use href="#i-anchor"/></svg>
+                    <span><span class="port__name">Malé</span><span class="port__note">Capital and main commercial port</span></span>
+                </button>
+                    <button class="port" type="button" data-port="gan" data-lng="73.1556" data-lat="-0.696">
+                    <svg aria-hidden="true"><use href="#i-anchor"/></svg>
+                    <span><span class="port__name">Gan</span><span class="port__note">Southern atoll port facility</span></span>
+                </button>
+                    <button class="port" type="button" data-port="kulhudhuffushi" data-lng="73.0671" data-lat="6.6262">
+                    <svg aria-hidden="true"><use href="#i-anchor"/></svg>
+                    <span><span class="port__name">Kulhudhuffushi</span><span class="port__note">Northern Maldives port</span></span>
+                </button>
+                    <button class="port" type="button" data-port="uligan" data-lng="72.9269" data-lat="7.084">
+                    <svg aria-hidden="true"><use href="#i-anchor"/></svg>
+                    <span><span class="port__name">Uligan</span><span class="port__note">Northern region operations</span></span>
+                </button>
+                </div>
+                <!--
+                    No slide/fade on the map box itself: Mapbox draws with WebGL,
+                    and a CSS transform on this box makes the map show up blank.
+                -->
+                <div class="map">
+                    <div class="map__canvas" id="port-locations-map"></div>
+                    <p class="map__note">The map could not be loaded. Please check your connection and try again.</p>
+                </div>
+            </div>
+        </section>
+        <!-- The team behind it -->
+        <section class="banner banner--center">
+            <div class="banner__media parallax">
+                <img src="Gallery/web/aboutpagepic-1600.webp" srcset="Gallery/web/aboutpagepic-900.webp 900w, Gallery/web/aboutpagepic-1600.webp 1600w, Gallery/web/aboutpagepic-2400.webp 2400w" sizes="(orientation: portrait) 130vh, 100vw" width="2400" height="1345" alt="AMSCO Cruise Port Operations" loading="lazy" decoding="async">
+            </div>
+            <div class="banner__body" data-reveal-group>
+                <h2 class="banner__quote">The AMSCO team combines decades of maritime expertise to deliver seamless, personalized service across every port in the Maldives — from luxury yachts and cruise liners to global cargo vessels.</h2>
+                <a class="btn btn--light" href="team.html">
+                <span>Meet the Team</span>
+                <svg class="btn__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__grid" data-reveal-group>
+            <div class="footer__brand">
+                <span class="footer__logo">
+                    <img src="logo/thumbnail_Outlook-Descriptio.png" alt="AMSCO Logo" width="100" height="42">
+                </span>
+                <h3>Alliance Management Services Co</h3>
+                <p>Your trusted maritime partner in the Maldives since 2000.</p>
+            </div>
+            <div class="footer__col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html#yacht-support">Yacht Support</a></li>
+                    <li><a href="services.html#cruise-support">Cruise Ship Support</a></li>
+                    <li><a href="services.html#cargo-support">Cargo Ship Support</a></li>
+                    <li><a href="services.html">All Services</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="enquire.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer__col footer__col--contact">
+                <h4>Contact</h4>
+                <ul>
+                    <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span>Renaatas Ithaa Mui, 204, Hullhumale, Maldives</span></li>
+                    <li><svg aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+9607786444">+960 7786444</a></li>
+                    <li><svg aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:abdullah.jaleel@amsco.com.mv">abdullah.jaleel@amsco.com.mv</a></li>
+                    <li><svg aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:amsco@dhivehinet.net.mv">amsco@dhivehinet.net.mv</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2026 Alliance Management Services Company. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp -->
+    <a class="whatsapp" href="https://wa.me/9607786444?text=Hi%20Abdullah%20Jaleel!%20I'm%20interested%20in%20your%20maritime%20services." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+        <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+        <span class="whatsapp__tip">Speak to one of our experts now!</span>
+    </a>
+</body>
+</html>
